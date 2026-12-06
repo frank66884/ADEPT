@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use ADEPT, please cite the accompanying manuscript."
+title: "ADEPT: Adaptive Dual-Path Evolution with Per-User Tuning for Graph-Based Recommendation"
+type: software
+version: 0.1.0
+license: MIT
+authors:
+  - family-names: Luo
+    given-names: Xiaolong
+  - family-names: Liu
+    given-names: Bo
+  - family-names: Huang
+    given-names: Zihao
+  - family-names: Zhang
+    given-names: Shichao
+  - family-names: Ye
+    given-names: Jingqi
+  - family-names: Han
+    given-names: Fujun

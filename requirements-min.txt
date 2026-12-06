@@ -1,0 +1,9 @@
+# Install the PyTorch wheel for your CPU/CUDA platform before this file.
+# Tested together on Python 3.10; see docs/VALIDATION.md for exact versions.
+numpy>=1.24,<2
+scipy>=1.10,<2
+pandas>=1.5,<3
+tqdm>=4.65,<5
+requests>=2.31,<3
+torch>=2.1,<3
+torch-geometric>=2.3,<3

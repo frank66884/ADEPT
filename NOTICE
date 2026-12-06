@@ -1,0 +1,14 @@
+ADEPT: Adaptive Dual-Path Evolution with Per-User Tuning for Graph-Based Recommendation
+
+Acknowledgments
+
+The coarse-to-fine neural user retrieval setup builds on CORONA:
+Junze Chen et al., "CORONA: A Coarse-to-Fine Framework for Graph-based
+Recommendation with Large Language Models", SIGIR 2025, pp. 2048-2058.
+https://github.com/BUPT-GAMMA/CORONA
+
+Reaction-diffusion graph contrastive learning builds on RDGCL:
+Jeongwhan Choi et al., "RDGCL: Reaction-Diffusion Graph Contrastive Learning
+for Recommendation", arXiv:2312.16563, 2023.
+
+License: MIT. See LICENSE for the full license text.

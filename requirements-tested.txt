@@ -1,0 +1,10 @@
+# Versions used for the offline CPU verification in docs/VALIDATION.md.
+# Python 3.10.19. Select a CPU/CUDA torch wheel appropriate for your platform.
+numpy==1.26.4
+scipy==1.15.3
+pandas==2.3.3
+torch==2.6.0
+torch-geometric==2.7.0
+# Remaining exact versions are recorded in docs/VALIDATION.md.
+tqdm==4.67.1
+requests==2.32.5
